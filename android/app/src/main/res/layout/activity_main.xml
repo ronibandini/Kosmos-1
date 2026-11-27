@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:fitsSystemWindows="true"
+    android:background="#F4F2EB">
+
+    <LinearLayout android:orientation="vertical" android:padding="20dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Kosmos-1 Date Converter"
+            android:textSize="22sp" android:textStyle="bold"
+            android:textColor="#202326" android:layout_marginBottom="4dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Convert dates for the Kosmos-1 biorhythm computer."
+            android:textSize="14sp" android:textColor="#666B70"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView android:id="@+id/birthLabel" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textSize="16sp"/>
+        <Button android:id="@+id/pickBirth" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Choose birth date"
+            android:layout_marginTop="6dp" android:layout_marginBottom="20dp"/>
+
+        <TextView android:id="@+id/interestLabel" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textSize="16sp"/>
+        <Button android:id="@+id/pickInterest" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Choose date of interest"
+            android:layout_marginTop="6dp"/>
+        <Button android:id="@+id/todayButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Use today"
+            android:layout_marginTop="6dp"/>
+
+        <Button android:id="@+id/convertButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Convert"
+            android:layout_marginTop="24dp" android:layout_marginBottom="24dp"/>
+
+        <TextView android:id="@+id/results" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textSize="15sp"
+            android:fontFamily="monospace" android:lineSpacingExtra="6dp"
+            android:background="#F4F2EB" android:padding="16dp"/>
+
+        <TextView android:id="@+id/versionLabel" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textSize="12sp"
+            android:layout_marginTop="24dp" android:gravity="center"/>
+    </LinearLayout>
+</ScrollView>

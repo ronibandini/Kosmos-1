@@ -1,5 +1,10 @@
 # Kosmos-1 Y2K Date Converter
 
+> **Also available as an Android app:** [android/](android/README.md) — a native
+> converter that prepopulates the date of interest with today. Install the
+> included [kosmos1-converter.apk](android/kosmos1-converter.apk) on Android 8+.
+> Same 21,252-day algorithm, verified against this web converter.
+
 <img width="692" height="812" alt="Kosmos1" src="https://github.com/user-attachments/assets/35e2e5a8-eabf-4253-bc46-539a75beea64" />
 
 
